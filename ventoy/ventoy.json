@@ -1,0 +1,10 @@
+{
+    "auto_install": [
+        {
+            "parent": "/tumpel",
+            "template": "/ventoy/preseed.cfg",
+            "autosel": 1,
+            "timeout": 10
+        }
+    ]
+}
